@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+data/
+*.mp4
+*.avi
+*.pt
+*.pth
+*.tflite
